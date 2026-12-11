@@ -11,6 +11,14 @@ A GenAI platform that automatically collects, filters and summarizes relevant ne
 - Topline summary by category: operations, suppliers and manufacturers, airline strategy
 - Source links for every item and a forward-looking outlook
 
+  
+
+https://github.com/user-attachments/assets/04ce1270-f604-4970-b211-86e920a8c179
+
+
+
+
+
 ## Architecture (high level)
 `News sources → Collect → Filter for relevance → GenAI summarization (Amazon Bedrock) → Report stored on Amazon S3 → Leadership`
 
